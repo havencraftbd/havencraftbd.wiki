@@ -55,3 +55,5 @@ Got stuck or found a bug? We’ve got an active community ready to help!
 
 * **Website:** [havencraft.pro](https://havencraft.pro)
 * **Discord:** [dc.havencraft.pro](https://dc.havencraft.pro)
+
+Jump into our Discord, introduce yourself, or open a ticket if you ever need help from staff. See you in-game!
