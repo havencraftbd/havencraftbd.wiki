@@ -53,4 +53,5 @@ Don't let anyone mess up your base! You can claim land using a **Golden Shovel**
 
 Got stuck or found a bug? We’ve got an active community ready to help!
 
+* **Website:** [havencraft.pro](https://havencraft.pro)
 * **Discord:** [dc.havencraft.pro](https://dc.havencraft.pro)
